@@ -2,6 +2,8 @@
 
 > **Status, September 2026:** GitHub Actions are currently paused on this repo, so automated data refreshes and deploys are not running. The data and any live site reflect the last build.
 
+[![Screenshot of the live site](.github/screenshot.png)](https://danieltomaro13.github.io/ChessAnalysis/)
+
 A free, browser-based **chess.com game review** and **tactics trainer** — the
 paid "Game Review" and "Puzzles" features, recreated to run entirely in your
 browser. No premium account, no backend, no sign-in. Hosted on GitHub Pages.
